@@ -1,0 +1,8 @@
+{
+  "name": "OneCore Launcher",
+  "description": "A futuristic hybrid app launcher blending Samsung One UI and iOS elements with smooth animations and integrated Gemini AI features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
